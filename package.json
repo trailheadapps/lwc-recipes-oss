@@ -30,7 +30,7 @@
         "jest-canvas-mock": "^2.5.8",
         "jest-environment-jsdom": "^30.5.2",
         "lint-staged": "^17.6.0",
-        "prettier": "^3.9.10",
+        "prettier": "^3.10.1",
         "rimraf": "^6.1.3"
     },
     "homepage": "https://github.com/trailheadapps/lwc-recipes-oss",
